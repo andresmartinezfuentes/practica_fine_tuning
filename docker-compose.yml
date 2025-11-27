@@ -1,10 +1,10 @@
 services:
-  fine-tune-kendrick:
+  fine-tune-amartinezf:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: fine-tune-kendrick
-    image: fine-tune-kendrick:latest
+    container_name: fine-tune-amartinezf
+    image: fine-tune-amartinezf:latest
     
     # GPU support (using runtime for compatibility)
     runtime: nvidia
@@ -25,9 +25,9 @@ services:
       # Mount code directory for easy editing
       - ./src:/app/src
       # Mount results directory to persist generated videos (host: /home/kucetina/workdata/results)
-      - /home/kucetina/workdata/results:/app/resultados
+      - /home/202110236/workdata/results:/app/resultados
       # Mount models directory to persist downloaded models (host: /home/kucetina/workdata/models)
-      - /home/kucetina/workdata/models:/app/models
+      - /home/202110236/workdata/models:/app/models
       # Mount cache for Hugging Face models
       - ./cache:/app/.cache
       # Mount resources
